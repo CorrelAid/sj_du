@@ -1,0 +1,5 @@
+model:        openai/gpt-4.1-mini
+few_shot:     True
+azure_acc:    0.6613
+llm_accuracy:  0.8482
+sample_size: 1311.0000

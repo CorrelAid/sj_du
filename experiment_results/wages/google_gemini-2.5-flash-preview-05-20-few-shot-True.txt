@@ -1,0 +1,5 @@
+model:        google/gemini-2.5-flash-preview-05-20
+few_shot:     True
+azure_acc:    0.6613272311212814
+llm_accuracy:  0.9169
+sample_size: 1311.0000

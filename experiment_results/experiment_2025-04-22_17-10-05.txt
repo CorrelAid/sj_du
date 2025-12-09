@@ -1,0 +1,99 @@
+Experiment Date: 2025-04-22_17-10-05
+Description: Testing Mistral Small model on form extraction
+
+Pipeline Arguments:
+------------------------------------------------------------
+pdf_paths: 8 PDF files
+llm_model: RedHatAI/Mistral-Small-3.1-24B-Instruct-2503-quantized.w4a16
+llm_base_url: https://correlaid--cdl-genial-sozial-du-mistral-small-serve.modal.run/v1
+preprocess: False
+resize_height: 1504
+
+Files processed: 8
+Azure Accuracy: 84.0
+MMLLM Accuracy: 61.0
+Predict
+Token Usage:
+Total Tokens Used: 175096
+Average Tokens per PDF: 21887.00
+Average Tokens per Segment: 1151.95
+
+MMLMM time elapsed: 0:05:09.767380
+
+Azure Field Accuracy Table:
+------------------------------------------------------------
+abweichendes_datum             75.0000
+arbeitet_bis                   100.0000
+arbeitet_von                   87.5000
+arbeitgeber_e_mail             62.5000
+arbeitgeber_einwilligung       100.0000
+arbeitgeber_nachname           87.5000
+arbeitgeber_ort                100.0000
+arbeitgeber_plz                62.5000
+arbeitgeber_straße             50.0000
+arbeitgeber_vorname            100.0000
+firma                          62.5000
+gesamtlohn_euro                100.0000
+klasse                         75.0000
+referenznummer                 100.0000
+schule                         50.0000
+schüler_einwilligung           87.5000
+schüler_nachname               100.0000
+schüler_telefon                75.0000
+schüler_vorname                100.0000
+teilnehmer_anzahl              100.0000
+tätigkeiten                    25.0000
+überweiser_e_mail              100.0000
+überweiser_entspricht_arbeitgeber 100.0000
+überweiser_nachname            100.0000
+überweiser_vorname             100.0000
+
+LLM Field Accuracy Table:
+------------------------------------------------------------
+abweichendes_datum             75.0000
+arbeitet_bis                   62.5000
+arbeitet_von                   50.0000
+arbeitgeber_e_mail             25.0000
+arbeitgeber_einwilligung       62.5000
+arbeitgeber_nachname           87.5000
+arbeitgeber_ort                75.0000
+arbeitgeber_plz                50.0000
+arbeitgeber_straße             12.5000
+arbeitgeber_vorname            37.5000
+firma                          37.5000
+gesamtlohn_euro                50.0000
+klasse                         37.5000
+referenznummer                 100.0000
+schule                         12.5000
+schüler_einwilligung           100.0000
+schüler_nachname               62.5000
+schüler_telefon                12.5000
+schüler_vorname                75.0000
+teilnehmer_anzahl              87.5000
+tätigkeiten                    25.0000
+überweiser_e_mail              100.0000
+überweiser_entspricht_arbeitgeber 87.5000
+überweiser_nachname            100.0000
+überweiser_vorname             100.0000
+
+Azure File Accuracy Table:
+------------------------------------------------------------
+560265          76.0000
+560269          84.0000
+560271          84.0000
+560273          88.0000
+560275          92.0000
+560277          84.0000
+560279          80.0000
+560283          84.0000
+
+LLM File Accuracy Table:
+------------------------------------------------------------
+560265          52.0000
+560269          52.0000
+560271          76.0000
+560273          68.0000
+560275          68.0000
+560277          64.0000
+560279          40.0000
+560283          68.0000

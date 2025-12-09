@@ -1,0 +1,5 @@
+model:        meta-llama/llama-4-maverick
+few_shot:     True
+azure_acc:    0.6613272311212814
+llm_accuracy:  0.8734
+sample_size: 1311.0000
